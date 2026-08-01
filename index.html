@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>EAT 随机选餐</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="screen" id="screen">
+      <img class="artwork" id="artwork" src="./frame-14.svg" alt="EAT 随机选餐界面" />
+
+      <section class="carousel carousel--top" aria-hidden="true">
+        <div class="track track--left">
+          <span class="strip"><img src="./frame-14.svg" alt="" /></span>
+          <span class="strip"><img src="./frame-14.svg" alt="" /></span>
+        </div>
+      </section>
+      <section class="carousel carousel--bottom" aria-hidden="true">
+        <div class="track track--right">
+          <span class="strip"><img src="./frame-14.svg" alt="" /></span>
+          <span class="strip"><img src="./frame-14.svg" alt="" /></span>
+        </div>
+      </section>
+
+      <img class="selected-left" src="./group-10.svg" alt="" />
+
+      <button class="hotspot mood mood--left" data-mood="left" aria-label="选择随便吃点"></button>
+      <button class="hotspot mood mood--middle" data-mood="middle" aria-label="选择正在纠结"></button>
+      <button class="hotspot mood mood--right" data-mood="right" aria-label="选择整点好的"></button>
+      <button class="hotspot help" aria-label="帮我选"></button>
+      <button class="hotspot frame17-back" aria-label="返回上一页"></button>
+      <button class="hotspot frame17-reselect" aria-label="重选"></button>
+
+      <button class="hotspot retry retry--left" data-retry="left" aria-label="随便吃点"></button>
+      <button class="hotspot retry retry--middle" data-retry="middle" aria-label="正在纠结"></button>
+      <button class="hotspot retry retry--right" data-retry="right" aria-label="整点好的"></button>
+
+      <button class="hotspot result-back" aria-label="返回心情选择"></button>
+      <button class="hotspot result-reselect" aria-label="重选下一个结果"></button>
+      <button class="hotspot result-share" aria-label="分享结果"></button>
+    </main>
+    <script src="./app.js"></script>
+  </body>
+</html>
